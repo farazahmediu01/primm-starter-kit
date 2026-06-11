@@ -164,6 +164,16 @@ primm-ai-starter-kit/
 
 ---
 
+## Gemini CLI Version
+
+This repo also includes a full port for Google's free Gemini CLI:
+`GEMINI.md` (house rules) and `.gemini/commands/*.toml` (the same seven
+slash commands). See [GEMINI-CLI-SETUP.md](GEMINI-CLI-SETUP.md) for
+setup and [examples/WALKTHROUGH-lists-and-loops.md](examples/WALKTHROUGH-lists-and-loops.md)
+for a complete guided two-cycle lesson.
+
+---
+
 ## Part of The AI Agent Factory
 
 This starter kit is used in [The AI Agent Factory](https://github.com/panaversity/agentfactory) book, starting at Chapter 42 (The PRIMM-AI+ Framework) and continuing through all chapters in Part 4: Programming in the AI Era.
